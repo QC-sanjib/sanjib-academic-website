@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import IRCMolecularViewer from "../components/IRCMolecularViewer";
 ---
 
 <Layout title="Sanjib Das | Home">
@@ -37,12 +38,8 @@ import Layout from "../layouts/Layout.astro";
       </div>
 
       <div class="hero-visual">
-        <div class="molecular-visual">
-          <span class="molecule-atom">A</span>
-          <span>—</span>
-          <span class="molecule-atom">B</span>
-        </div>
-      </div>
+  <IRCMolecularViewer client:load />
+</div>
 
     </div>
   </section>

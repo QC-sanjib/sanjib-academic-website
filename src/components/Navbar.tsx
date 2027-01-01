@@ -26,21 +26,23 @@ export default function Navbar() {
             </a>
           ))}
 
+          {/* CV */}
           <a
-  href="/documents/Sanjib_Das_CV.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  CV ↗
-</a>
+            href="/documents/Sanjib_Das_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CV ↗
+          </a>
 
+          {/* GitHub */}
           <a
-  href="https://github.com/QC-sanjib"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  GitHub ↗
-</a>
+            href="https://github.com/QC-sanjib"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
 
         </div>
       </nav>
