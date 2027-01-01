@@ -1,11 +1,71 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Sanjib Das | Home">
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div>
+        <div class="eyebrow">
+         Indian Institute of Technology Hyderabad | COMPUTATIONAL CHEMISTRY
+        </div>
+
+        <h1>
+          Understanding<br />
+          <span>chemical reactions dynamics </span><br />
+          through modern computation technique.
+        </h1>
+
+        <p class="hero-description">
+         I am a theoretical and computational chemist interested in understanding chemical reaction mechanisms and 
+         dynamics through advanced computational approaches. My research focuses on machine-learning and RKHS-based 
+         potential energy surfaces, nuclear quantum effects in gas-phase reactions, nonadiabatic molecular dynamics 
+         using surface hopping methods, and DFT-based investigations of organic reaction mechanisms.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="/research-interests" class="button button-primary">
+            Research
+          </a>
+
+          <a href="/publications" class="button">
+            Publications
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="molecular-visual">
+          <span class="molecule-atom">A</span>
+          <span>—</span>
+          <span class="molecule-atom">B</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <h2 class="section-title">Welcome</h2>
+
+      <p class="section-intro">
+        Welcome to my personal academic website. I am a Ph.D. student in {" "}
+        <a
+        href="https://sites.google.com/view/debasish-koner"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-link"
+      >
+        CCML Lab, IIT Hyderabad
+      </a> 
+        {" "} of Dr. Debasish Koner. Here you can find my research, publications. 
+      </p>
+
+    </div>
+  </section>
+
 </Layout>

@@ -1,23 +1,72 @@
+---
+import Navbar from "../components/Navbar";
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+}
+
+const { title = "Sanjib Das | Academic Website" } = Astro.props;
+---
+
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Academic and research profile of Sanjib Das, computational chemistry researcher." />
+    <title>{title}</title>
+  </head>
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
+  <body>
+    <Navbar />
+
+    <main>
+      <slot />
+    </main>
+
+   <footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- Your affiliation -->
+    <div class="footer-column">
+      <h4>Sanjib Das</h4>
+      <p>Department of Chemistry , Lab - 107</p>
+      <p>Indian Institute of Technology Hyderabad</p>
+      <p>Telangana, India</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <p>
+    <a href="mailto:your-email@example.com">
+     cy25resch11005@iith.ac.in
+     mrsanjibdas2000@gmail.com
+    </a>
+  </p>
+    </div>
+
+    <!-- Elsewhere -->
+    <div class="footer-column">
+      <h4>Elsewhere</h4>
+      <p>
+        <a href="https://github.com/QC-sanjib"
+           target="_blank"
+           rel="noopener noreferrer">GitHub</a>
+      </p>
+      <p>
+        <a href="https://www.linkedin.com/in/sanjib-das-%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%80%E0%A6%AC-%E0%A6%A6%E0%A6%BE%E0%A6%B8-64a061231"
+           target="_blank"
+           rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2027 Sanjib Das · Academic Website</p>
+  </div>
+</footer>
+  </body>
+</html>
