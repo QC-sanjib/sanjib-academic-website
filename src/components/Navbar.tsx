@@ -7,6 +7,7 @@ const navigation = [
   { name: "Research Experience", href: "/research-experience" },
   { name: "Publications", href: "/publications" },
   { name: "Academic Training", href: "/academic-training" },
+  { name: "Team", href: "/team" },
 ];
 
 export default function Navbar() {

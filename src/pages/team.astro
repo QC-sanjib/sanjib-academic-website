@@ -1,0 +1,346 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Research Team | Sanjib Das">
+
+  <main class="team-page">
+
+    <header class="page-header">
+      <p class="eyebrow">COMPUTATIONAL CHEMISTRY & MACHINE LEARNING LAB</p>
+      <h1>Our Research Team</h1>
+      <p>
+        Meet the supervisor and fellow researchers working in our research group
+        at the Department of Chemistry, IIT Hyderabad.
+      </p>
+    </header>
+
+    <!-- Supervisor Section -->
+    <section class="supervisor-section">
+
+      <h2>My Supervisor</h2>
+
+      <div class="supervisor-card">
+
+        <div class="supervisor-content">
+
+          <h3>Dr. Debasish Koner</h3>
+
+          <p class="designation">
+            Assistant Professor<br />
+            Department of Chemistry<br />
+            Indian Institute of Technology Hyderabad
+          </p>
+
+          <p class="bio">
+            His research focuses on chemical reaction dynamics,
+            molecular spectroscopy, and the application of machine learning
+            in chemistry, chemical physics, and related scientific fields.
+          </p>
+
+          <p class="bio">
+            His research group works on quantum and classical reaction dynamics,
+            machine-learning-based potential energy surfaces, molecular
+            spectroscopy, and computational approaches for understanding
+            complex chemical and physical systems . Also working on Protein-nucleotides interaction , peptide and DNA design,
+            disease diagandnosis and biomarkers from mass spectra, Material design and property prediction.
+          </p>
+
+          <div class="research-tags">
+            <span>Reaction Dynamics</span>
+            <span>Computational Chemistry</span>
+            <span>Machine Learning</span>
+            <span>Molecular Spectroscopy</span>
+            <span>Quantum Dynamics</span>
+          </div>
+
+          <div class="profile-links">
+            <a
+              href="https://sites.google.com/view/debasish-koner"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Academic Website ↗
+            </a>
+
+            <a
+              href="https://scholar.google.com/citations?user=rztuGTYAAAAJ&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Scholar ↗
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Other Team Members -->
+    <section class="members-section">
+
+      <h2>Other Team Members</h2>
+
+      <p class="section-intro">
+        Researchers and fellow PhD scholars in our research group.
+      </p>
+
+      <div class="members-grid">
+
+        <article class="member-card">
+          <div class="member-avatar">DK</div>
+          <h3>Deepsikha Kalita</h3>
+          <p class="member-role">PhD Student</p>
+          <p class="member-institute">
+            IIT Hyderabad
+          </p>
+          <span class="member-interest">Reaction Dynamics</span>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">LP</div>
+          <h3>Libun Pradhan</h3>
+          <p class="member-role">PhD Student</p>
+          <p class="member-institute">
+            IIT Hyderabad
+          </p>
+          <span class="member-interest">Generative AI</span>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">TK</div>
+          <h3>Tejaswini Kalita</h3>
+          <p class="member-role">PhD Student</p>
+          <p class="member-institute">
+            IIT Hyderabad
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <div class="group-link">
+      <p>
+        Explore the complete research group and its activities.
+      </p>
+      <a
+        href="https://sites.google.com/view/debasish-koner/group"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Visit Group Website ↗
+      </a>
+    </div>
+
+  </main>
+
+</Layout>
+
+<style>
+
+  .team-page {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 25px 60px;
+  }
+
+  .page-header {
+    margin-bottom: 55px;
+  }
+
+  .eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  .page-header h1 {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    color: var(--text-primary);
+    margin: 15px 0;
+  }
+
+  .page-header > p:last-child {
+    color: var(--text-secondary);
+    max-width: 650px;
+    line-height: 1.8;
+  }
+
+  h2 {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    color: var(--text-primary);
+    margin-bottom: 25px;
+  }
+
+  .supervisor-section {
+    margin-bottom: 65px;
+  }
+
+  .supervisor-card {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px;
+  }
+
+  .role-label {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+  }
+
+  .supervisor-content h3 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    margin: 12px 0;
+    color: var(--text-primary);
+  }
+
+  .designation {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .bio {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 20px;
+  }
+
+  .research-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+  }
+
+  .research-tags span,
+  .member-interest {
+    background: #f5eee7;
+    color: #a65d36;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+
+  .profile-links {
+    display: flex;
+    gap: 22px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+
+  .profile-links a,
+  .group-link a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .profile-links a:hover,
+  .group-link a:hover {
+    text-decoration: underline;
+  }
+
+  .members-section {
+    margin-top: 60px;
+  }
+
+  .section-intro {
+    color: var(--text-secondary);
+    margin-top: -12px;
+    margin-bottom: 30px;
+  }
+
+  .members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+
+  .member-card {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  }
+
+  .member-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2ebdd;
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-size: 22px;
+  }
+
+  .member-card h3 {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+  }
+
+  .member-role {
+    color: var(--accent);
+    font-size: 13px;
+    margin-bottom: 5px;
+  }
+
+  .member-institute {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .group-link {
+    margin-top: 55px;
+    padding: 25px;
+    background: var(--footer-background);
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .group-link p {
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+  }
+
+  @media (max-width: 750px) {
+    .members-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+      font-size: 34px;
+    }
+
+    .supervisor-card {
+      padding: 24px;
+    }
+  }
+
+</style>
